@@ -38,11 +38,10 @@ The full expected output is in [`verification.txt`](verification.txt). The check
 | [`certificate.json`](certificate.json) | The certificate: 12 rational identities and a cover of five parameter domains by 157 boxes. It is read only as data. |
 | [`requirements.txt`](requirements.txt) | Pinned dependency (`sympy==1.14.0`). |
 | [`verification.txt`](verification.txt) | Output of a passing run. |
-| [`NOTES.txt`](NOTES.txt) | Technical notes: what the checker proves, the five domains, and the derivation of the A2 sampling coefficient. |
 
 ## Scope
 
-The checker replaces the computational step of the proof (Appendix C of the paper). The combinatorial reduction in Appendix B (the two blocking sets, odd-order padding, overlap localization, the exclusion of |B<sub>2</sub>| ≤ 2 and the sampling inequalities) must still be verified by reading the paper. [`NOTES.txt`](NOTES.txt) spells out where the boundary lies.
+The checker provides code for the computational step of the proof (Appendix C of the paper). The combinatorial reduction in Appendix B (the two blocking sets, odd-order padding, overlap localization, the exclusion of |B<sub>2</sub>| ≤ 2 and the sampling inequalities) must still be verified by reading the paper.
 
 ## Citation
 
